@@ -8,12 +8,12 @@ Designed By Shane Hooper & Mike Fisher
 This is still a work in progress. I'll be add more files today 5/1/20
 
 The whole idea is to build a corexy printer that has:
-Modular
-Scalable to a larger format
-Linear Rails
-The BOM utilizes standard and available printer parts people already have so they can convert their printer into a SolidCore.
-Easily add an enclosure.
-The components are metal or printable.
+* Modular
+* Scalable to a larger format
+* Linear Rails
+* BOM utilizes standard and available printer parts people already have so they can convert their printer into a SolidCore
+* Easily add an enclosure
+* The components are metal or printable
 
 We’ll probably make some changes such as reorienting the the y-axis linear rail into a vertical position similar to the RailCore, redesigning the carriages and motor/belt mounting plates where the z-axis motors are placed on the bottom of the machine. When I first designed the plates I thought it would look cool with the motors on top but after I machined everything I realized that moving the bed up and down could cause deflection in the main plates. I’m also considering making the carriage components and rail support one piece similar to the latest update on E3D’s Tool Changing printer.
 
@@ -23,7 +23,12 @@ The left motor plates are going to be re-machined to give room for a tool change
 
 The overall footprint of the machine relative to print volume is somewhat excessive. In order to have a solid enclosure design I had to move the motors inside the frame boundary. This sacrificed the overall printer size to print volume ratio.
 
-This design was inspired by the RailCore, HyperCube Evolution or HEVO, D-Bot, Mike Fisher’s QuadRod and Maarten van Lier’s corexy build.
+This design was inspired by:
+* RailCore
+* HyperCube Evolution or HEVO
+* D-Bot 
+* Mike Fisher’s QuadRod 
+* Maarten van Lier’s corexy build.
 
 I'll update the files when finished but there’s still a lot of work to be done.
 www.3ddistributed.com
