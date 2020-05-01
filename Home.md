@@ -5,6 +5,9 @@
 Designed By Shane Hooper & Mike Fisher
 3D Distributed
 
+## Gantry & Carriage
+![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
+
 This is still a work in progress. I'll be add more files today 5/1/20
 
 The whole idea is to build a corexy printer that has:
