@@ -1,4 +1,5 @@
-SolidCore CoreXY 3D Printer
+# CoreXY
+![SolidCore CoreXY 3D Printer](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2020/04/SolidCore-CoreXY-3D-Printer.jpg?w=575&ssl=1)
 Designed By Shane Hooper & Mike Fisher
 3D Distributed
 
