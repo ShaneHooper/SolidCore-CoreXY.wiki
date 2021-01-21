@@ -34,3 +34,4 @@ This design was inspired by:
 
 I'll update the files when finished but there’s still a lot of work to be done.
 www.3ddistributed.com
+[Thingiverse](https://www.thingiverse.com/thing:4307266)
