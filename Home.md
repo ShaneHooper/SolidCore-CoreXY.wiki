@@ -3,19 +3,21 @@
 
 ## SolidCore CoreXY: All Metal Platform
 ![All Metal CoreXY Platform](https://cdn.thingiverse.com/assets/a0/9c/45/04/84/SolidCore-3d-printer-corexy-Up-Close-3.jpg)
-## Gantry & Carriage
-![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
-This is still a work in progress. I'll be add more files today 5/1/20
-
-The whole idea is to build a corexy printer that has:
+## Mechanical Arrangement
+Our long term goal is to is to build a modular platform, not just a printer. Think of it as an ecosystem of parts that can be arranged in different configurations and adapted for unique applications.
+* All Metal Parts
+* Upgrades
+* Customizable
+The whole idea is to design an open-source corexy printer that is:
 * Modular
 * Scalable to a larger format
 * Linear Rails
 * BOM utilizes standard and available printer parts people already have so they can convert their printer into a SolidCore
 * Easily add an enclosure
-* The components are metal or printable
 
 
+## Gantry & Carriage
+![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
 While the SolidCore design is still a work in progress it’s slowly but surely materializing. For now we decided to go with a simple but functional design but still have many plans that will later be adapted for additional tools and configurations. We recently moved the z-axis motors to the bottom of the printer and are setup to either use three independent driven z-axis motors or a single driven motor with the belt path connecting to three z-axis lead screws.
 
 ## Mechanical Arrangement
