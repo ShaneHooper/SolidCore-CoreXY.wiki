@@ -2,13 +2,12 @@
 ![SolidCore CoreXY 3D Printer](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2020/04/SolidCore-CoreXY-3D-Printer.jpg?w=575&ssl=1)
 
 ## SolidCore CoreXY: All Metal Platform
-![All Metal CoreXY Platform](https://cdn.thingiverse.com/assets/a0/9c/45/04/84/SolidCore-3d-printer-corexy-Up-Close-3.jpg)
-## Mechanical Arrangement
 Our long term goal is to is to build a modular platform, not just a printer. Think of it as an ecosystem of parts that can be arranged in different configurations and adapted for unique applications.
 * All Metal Parts
 * Upgrades
 * Customizable
-
+## Mechanical Arrangement
+![All Metal CoreXY Platform](https://cdn.thingiverse.com/assets/a0/9c/45/04/84/SolidCore-3d-printer-corexy-Up-Close-3.jpg)
 The whole idea is to design an open-source corexy printer that is:
 * Modular
 * Scalable to a larger format
