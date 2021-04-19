@@ -26,6 +26,7 @@ We’ll probably make some changes such as reorienting the the y-axis linear rai
 While the SolidCore 3D Printer design had a lot of influence from the Railcore's design, which also has the "x" shape belt path that some say “serves no purpose.” True, but you see the quality prints that the Railcore community is putting out. The print quality of the RailCore is AMAZING! Although the belts don't have to cross if the pulleys are at different z-levels. I originally thought that the difference between the hbot core xy design was that the corexy belts crossing segment. 
 
 ## CoreXY Kinematics
+![CoreXY Kinematics](https://www.researchgate.net/profile/Shane_Hooper/publication/346036049/figure/fig1/AS:966073641865219@1607341313422/CoreXY-Mechanism_W640.jpg)
 The corexy kinematics is a complex motion system with dedicated stepper motors for each axis. The X and Y motors move together or opposite of each other to move the carriage from left to right or towards or away . If you were to move just one motor you would see the print head move diagonal.. If the two motors move opposite of each other the print head will move along the X-axis, If the two motors move in the same direction the carriage will move along the Y-axis.
 ## Motor Movement
 Both Motors Move Clockwise >> Carriage Moves Left
