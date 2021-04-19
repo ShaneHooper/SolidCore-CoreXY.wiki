@@ -2,7 +2,7 @@
 ![SolidCore CoreXY 3D Printer](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2020/04/SolidCore-CoreXY-3D-Printer.jpg?w=575&ssl=1)
 
 ## SolidCore CoreXY: All Metal Platform
-
+![All Metal CoreXY Platform](https://cdn.thingiverse.com/assets/a0/9c/45/04/84/SolidCore-3d-printer-corexy-Up-Close-3.jpg)
 ## Gantry & Carriage
 ![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
 This is still a work in progress. I'll be add more files today 5/1/20
