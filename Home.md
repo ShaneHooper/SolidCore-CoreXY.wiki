@@ -19,6 +19,8 @@ With the motor and idler mounts placed on the inside corners of the frame gives 
 ## CoreXY Mechanism
 ![SolidCore Mechanical Arrangement](https://3ddistributed.com/wp-content/uploads/2020/08/20200815_065925-1024x768.jpg)
 While the SolidCore design is still a work in progress it’s slowly but surely materializing. For now we decided to go with a simple but functional design but still have many plans that will later be adapted for additional tools and configurations. We recently moved the z-axis motors to the bottom of the printer and are setup to either use three independent driven z-axis motors or a single driven motor with the belt path connecting to three z-axis lead screws.
+### Buy CoreXY Mechanism
+https://3ddistributed.com/product/corexy-mechanism/
 
 We’ll probably make some changes such as reorienting the the y-axis linear rail into a vertical position similar to the RailCore, redesigning the carriages and motor/belt mounting plates where the z-axis motors are placed on the bottom of the machine. I’m also considering making the carriage components and rail support one piece similar to the latest update on E3D’s Tool Changing printer.
 
