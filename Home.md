@@ -16,16 +16,16 @@ With the motor and idler mounts placed on the inside corners of the frame gives 
 * Easily add an enclosure
 
 
-## Mechanical Arrangement
+## CoreXY Mechanism
 ![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
 While the SolidCore design is still a work in progress it’s slowly but surely materializing. For now we decided to go with a simple but functional design but still have many plans that will later be adapted for additional tools and configurations. We recently moved the z-axis motors to the bottom of the printer and are setup to either use three independent driven z-axis motors or a single driven motor with the belt path connecting to three z-axis lead screws.
 
 We’ll probably make some changes such as reorienting the the y-axis linear rail into a vertical position similar to the RailCore, redesigning the carriages and motor/belt mounting plates where the z-axis motors are placed on the bottom of the machine. I’m also considering making the carriage components and rail support one piece similar to the latest update on E3D’s Tool Changing printer.
 
-## CoreXY Mechanism
+## Belt Path
 While the SolidCore 3D Printer design had a lot of influence from the Railcore's design, which also has the "x" shape belt path that some say “serves no purpose.” True, but you see the quality prints that the Railcore community is putting out. The print quality of the RailCore is AMAZING! Although the belts don't have to cross if the pulleys are at different z-levels. I originally thought that the difference between the hbot core xy design was that the corexy belts crossing segment. 
 
-## Belt Path
+## Belt Routing
 Offsetting the stepper motors with stacked belt path pulleys may give the belts a clean run and simplify belt alignment. A printer's motors can be offset at different heights so that the belt routing runs a straight belt path and don't have to be twisted. But this belt routing path would also mean that on one side of the gantry the belt would have the teeth on the side of the idler wheel which wouldn't run as smooth and could lead to artifacts within printed parts.
 We already designed and built the SolidCore with the crossed belt path so we're going to stick with it for now. Later on after many performance tests I'll try out some other design configurations to test out any changes. 
 
