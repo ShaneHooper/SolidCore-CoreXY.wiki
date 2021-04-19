@@ -8,6 +8,7 @@ Our long term goal is to is to build a modular platform, not just a printer. Thi
 * All Metal Parts
 * Upgrades
 * Customizable
+
 The whole idea is to design an open-source corexy printer that is:
 * Modular
 * Scalable to a larger format
@@ -16,18 +17,18 @@ The whole idea is to design an open-source corexy printer that is:
 * Easily add an enclosure
 
 
-## Gantry & Carriage
+## Mechanical Arrangement
 ![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
 While the SolidCore design is still a work in progress it’s slowly but surely materializing. For now we decided to go with a simple but functional design but still have many plans that will later be adapted for additional tools and configurations. We recently moved the z-axis motors to the bottom of the printer and are setup to either use three independent driven z-axis motors or a single driven motor with the belt path connecting to three z-axis lead screws.
 
-## Mechanical Arrangement
-Our long term goal is to is to build a modular platform, not just a printer. Think of it as an ecosystem of parts that can be arranged in different configurations and adapted for unique applications.
-
-Mods
-Upgrades
-Customized Parts
-
 We’ll probably make some changes such as reorienting the the y-axis linear rail into a vertical position similar to the RailCore, redesigning the carriages and motor/belt mounting plates where the z-axis motors are placed on the bottom of the machine. I’m also considering making the carriage components and rail support one piece similar to the latest update on E3D’s Tool Changing printer.
+
+## CoreXY Mechanism
+While the SolidCore 3D Printer design had a lot of influence from the Railcore's design, which also has the "x" shape belt path that some say “serves no purpose.” True, but you see the quality prints that the Railcore community is putting out. The print quality of the RailCore is AMAZING! Although the belts don't have to cross if the pulleys are at different z-levels. I originally thought that the difference between the hbot core xy design was that the corexy belts crossing segment. 
+
+We already designed and built the SolidCore with the crossed belt path so we're going to stick with it for now. Later on after many performance tests I'll try out some other design configurations to test out any changes. 
+
+
 
 This design was inspired by the RailCore, HyperCube Evolution or HEVO, D-Bot, Mike Fisher’s QuadRod and Maarten van Lier’s corexy build.
 
