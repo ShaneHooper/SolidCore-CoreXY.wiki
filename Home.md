@@ -1,9 +1,7 @@
-# CoreXY
+# SolidCore CoreXY
 ![SolidCore CoreXY 3D Printer](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2020/04/SolidCore-CoreXY-3D-Printer.jpg?w=575&ssl=1)
 
-## SolidCore
-Designed By Shane Hooper & Mike Fisher
-3D Distributed
+SolidCore CoreXY: All Metal Platform
 
 ## Gantry & Carriage
 ![CoreXY Carriage](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/04/corexy-xy-carriage-1.jpg?w=1060&ssl=1)
