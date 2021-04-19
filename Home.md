@@ -27,6 +27,7 @@ While the SolidCore 3D Printer design had a lot of influence from the Railcore's
 
 ## CoreXY Kinematics
 ![CoreXY Kinematics](https://www.researchgate.net/profile/Shane_Hooper/publication/346036049/figure/fig1/AS:966073641865219@1607341313422/CoreXY-Mechanism_W640.jpg)
+
 The corexy kinematics is a complex motion system with dedicated stepper motors for each axis. The X and Y motors move together or opposite of each other to move the carriage from left to right or towards or away . If you were to move just one motor you would see the print head move diagonal.. If the two motors move opposite of each other the print head will move along the X-axis, If the two motors move in the same direction the carriage will move along the Y-axis.
 ## Motor Movement
 Both Motors Move Clockwise >> Carriage Moves Left
