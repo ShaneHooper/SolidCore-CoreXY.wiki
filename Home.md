@@ -8,7 +8,7 @@ Our long term goal is to is to build a modular platform, not just a printer. Thi
 * Customizable
 ## Mechanical Arrangement
 ![All Metal CoreXY Platform](https://cdn.thingiverse.com/assets/a0/9c/45/04/84/SolidCore-3d-printer-corexy-Up-Close-3.jpg)
-The whole idea is to design an open-source corexy printer that is:
+With the motor and idler mounts placed on the inside corners of the frame gives us clearance to easily mount an enclosure. This configuration also eleminates any design constraints of overall length and width which maker the machine completely modular and scalable. Eventually we would like to have a spreadsheet or configuration tool that will allow you to input the current frame or linear rails that someone already owns and output length and rail options. Or if you’re aiming for a specific build area, you can input the data and it will output the frame and rail length options.The whole idea is to design an open-source corexy printer that is:
 * Modular
 * Scalable to a larger format
 * Linear Rails
