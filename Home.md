@@ -41,19 +41,9 @@ Read More https://3ddistributed.com/corexy-3d-printer/corexy-kinematics
 Offsetting the stepper motors with stacked belt path pulleys may give the belts a clean run and simplify belt alignment. A printer's motors can be offset at different heights so that the belt routing runs a straight belt path and don't have to be twisted. But this belt routing path would also mean that on one side of the gantry the belt would have the teeth on the side of the idler wheel which wouldn't run as smooth and could lead to artifacts within printed parts.
 We already designed and built the SolidCore with the crossed belt path so we're going to stick with it for now. Later on after many performance tests I'll try out some other design configurations to test out any changes. 
 
+![CoreXY Motor Mount](https://cdn.hackaday.io/images/6820651616550038668.jpg)
 
 
-This design was inspired by the RailCore, HyperCube Evolution or HEVO, D-Bot, Mike Fisher’s QuadRod and Maarten van Lier’s corexy build.
-
-I'll update the files when finished but there’s still a lot of work to be done.
-https://3ddistributed.com/corexy-3d-printer/
-https://hackaday.io/Corexy
-This design was inspired by:
-* RailCore
-* HyperCube Evolution or HEVO
-* D-Bot 
-* Mike Fisher’s QuadRod 
-* Maarten van Lier’s corexy build.
 
 I'll update the files when finished but there’s still a lot of work to be done.
 www.3ddistributed.com
