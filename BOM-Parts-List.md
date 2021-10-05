@@ -42,3 +42,10 @@ X-Carriage Parts List – BOM Guide
 ## Y-Carriage Assembly
 ![Y-Carriage Assembly](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2021/05/y-carriage-assembly.jpg?w=768&is-pending-load=1#038;ssl=1)
 
+## Z-Axis
+![SolidCore Z-Axis Design](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2021/03/SolidCore-Z-Axis.jpg?w=768&is-pending-load=1#038;ssl=1)
+## Z-Axis Parts List
+![Z-Axis Parts List Diagram Explained](https://i0.wp.com/3ddistributed.com/wp-content/uploads/2021/05/Z-Axis_Design_lead_screw_collar_Reversed_idler_bracket_Diagram_z_axis_mod.jpg?resize=768%2C793&is-pending-load=1#038;ssl=1)
+## Motor Plates / Idler Pulley Parts
+![Motor Plates And Idler Pulley](https://i1.wp.com/3ddistributed.com/wp-content/uploads/2020/11/SolidCore-CoreXY-Printer-Top-Plates.jpg?resize=768%2C750&is-pending-load=1#038;ssl=1)
+
