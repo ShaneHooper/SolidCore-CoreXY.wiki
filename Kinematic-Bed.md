@@ -9,5 +9,5 @@ Since 3 points define a plain 3 screws, evenly placed in a triangle will raise a
 ![](https://i0.wp.com/3ddistributed.com/wp-content/uploads/2021/06/Kinematic_Coupling_Bed_mounts_Seated-1.jpg?resize=768%2C432&is-pending-load=1#038;ssl=1)
 
 **Read More**
-[https://3ddistributed.com/corexy-3d-printer/](SolidCore CoreXY)
+[SolidCore CoreXY](https://3ddistributed.com/corexy-3d-printer)
 [Kinematic Bed Design](https://corexybuild.blogspot.com/2021/06/kinematic-bed-mounting.html)
