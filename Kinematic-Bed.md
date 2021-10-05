@@ -10,3 +10,4 @@ Since 3 points define a plain 3 screws, evenly placed in a triangle will raise a
 
 **Read More**
 [https://3ddistributed.com/corexy-3d-printer/](SolidCore CoreXY)
+[https://corexybuild.blogspot.com/2021/06/kinematic-bed-mounting.html](Kinematic Bed Design)
