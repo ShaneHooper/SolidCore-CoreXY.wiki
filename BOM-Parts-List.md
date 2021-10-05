@@ -1,4 +1,4 @@
-# BOM Parts List
+# Parts List
 The SolidCore CoreXY design is an open source project. Feel free to download the files and use them for your own 3d printer build or design. Just give us a shout out.
 
 ## Gantry - Carriage: CoreXY Mechanism
