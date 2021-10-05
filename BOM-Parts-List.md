@@ -4,6 +4,9 @@ The SolidCore CoreXY design is an open source project. Feel free to download the
 ## Gantry - Carriage: CoreXY Mechanism
 ![SolidCore CoreXY Gantry](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2020/11/SolidCore-CoreXY-Carriage-Y-Carriage.jpg?resize=768%2C526&is-pending-load=1#038;ssl=1)
 
+## Gantry Design Diagram Guide
+![Gantry Design Diagram](https://i0.wp.com/3ddistributed.com/wp-content/uploads/2021/04/SolidCore-Carriage-Diagram.jpg?resize=768%2C1483&ssl=1)
+
 The carriage and gantry are designed to be lightweight and heavy-duty for high-speed 3d printing. We’ll probably make some changes such as reorienting the the y-axis linear rail into a vertical position similar to the RailCore but the current horizontal version will be easier to adopt an E3D Toolchanger or tool changer parts.
 
 ## X-Carriage
@@ -32,4 +35,10 @@ X-Carriage Parts List – BOM Guide
 * 2 x GT2 Idlers
 
 * 4 x 10.5mm Pulley Spacers
+
+## Y-Carriage / Extruder Carriage 
+[https://i0.wp.com/3ddistributed.com/wp-content/uploads/2021/05/hotend-mount-assemble-to-y-carriage-diagram.jpg?w=768&is-pending-load=1#038;ssl=1](Y-Carriage Extruder Carriage Diagram Explained)
+![Aluminum Y-Carriage Assembly](https://i0.wp.com/3ddistributed.com/wp-content/uploads/2021/05/y-carriage-belt-path.jpg?resize=768%2C498&is-pending-load=1#038;ssl=1)
+## Y-Carriage Assembly
+![Y-Carriage Assembly](https://i2.wp.com/3ddistributed.com/wp-content/uploads/2021/05/y-carriage-assembly.jpg?w=768&is-pending-load=1#038;ssl=1)
 
